@@ -77,6 +77,6 @@ A few things that are defaults in my projects rather than extras:
 - 🌐 Portfolio & case studies — [nurlanqadirov.az](https://www.nurlanqadirov.az)
 - 💼 LinkedIn — [nurlan-qadirov](https://www.linkedin.com/in/nurlan-qadirov-617470315/)
 - 💬 WhatsApp — [+994 50 454 41 11](https://wa.me/994504544111)
-- ✉️ Email — nurlanqadirovv4@gmail.com
+- ✉️ Email — info@nurlanqadirov.az
 
 Available for freelance and contract work, remotely or on-site in Baku.
