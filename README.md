@@ -1,82 +1,90 @@
 # Nurlan Qadirov
 
-**Frontend & Full-Stack Developer — Baku, Azerbaijan**
+**Frontend Developer — React · Next.js · TypeScript**
+📍 Istanbul, Türkiye · 🟢 Open to full-time frontend roles (on-site / hybrid in Istanbul, or remote)
 
-I build production web applications and e-commerce platforms with React, Next.js, TypeScript, Tailwind CSS and Node.js. I work day-to-day inside a cybersecurity company, so I approach every interface through three lenses at once: user experience, performance and security.
+I build fast, multilingual, production web apps with React, Next.js, TypeScript and Tailwind CSS — and I take them all the way to a live server. I have shipped sites for real clients end to end: interface, admin panel, authentication, deployment and SEO.
 
-🌐 **[nurlanqadirov.az](https://www.nurlanqadirov.az)** · 📍 Baku, Azerbaijan · 🗣️ Azerbaijani, English, Russian
+I previously worked as an in-house developer at a cybersecurity company, which shaped how I build: every interface is designed through three lenses at once — user experience, performance and security.
+
+🌐 [nurlanqadirov.az](https://www.nurlanqadirov.az) · 💼 [LinkedIn](https://www.linkedin.com/in/nurlan-qadirov-617470315) · ✉️ info@nurlanqadirov.az
+🗣️ Azerbaijani (native) · Turkish · English · Russian
 
 ---
 
 ## Featured work
 
-Every project below has a detailed case study explaining the problem, what was built, and the reasoning behind each technical decision — including the trade-offs I chose against.
+Each project has a case study on my site covering the problem, the architecture and the reasoning behind every technical decision — including the trade-offs I chose against.
 
 ### Harmal — luxury jewellery e-commerce
 [harmal.az](https://harmal.az) · [Case study →](https://www.nurlanqadirov.az/en/projects/harmal)
 
-A trilingual (AZ/EN/RU) e-commerce site for a Baku brand selling handmade jewellery and natural silk kəlağayı. **Full-stack**, built from scratch — not on Shopify or WooCommerce.
+Trilingual (AZ/EN/RU) e-commerce site for a Baku brand selling handmade jewellery and silk kəlağayı. Built from scratch — not Shopify or WooCommerce.
 
-- Next.js App Router, three languages on separate routes with hreflang
+- Next.js App Router, one route per language, hreflang alternates
 - Prisma + SQLite data model
-- Hand-rolled JWT authentication stored in an `httpOnly` cookie
-- Custom admin panel: products, collections, journal articles, image uploads, enquiries
-- Self-hosted on a VPS — Nginx reverse proxy, Next.js server process under PM2
+- JWT authentication in an httpOnly cookie
+- Custom admin panel: products, collections, journal, image uploads, enquiries
+- Self-hosted on a VPS — Nginx reverse proxy, PM2
 
-### Aristocrat Social & Business Club — invitation-only B2B membership platform
+### Aristocrat Social & Business Club — invitation-only membership platform
 [aristocratnetworking.club](https://aristocratnetworking.club) · [Case study →](https://www.nurlanqadirov.az/en/projects/aristocrat)
 
-A membership site for a Baku business club that admits members by invitation only. **Full-stack**, with a deliberate architectural constraint: no database.
+Membership site for a business club that admits members by invitation only — built with a deliberate constraint: no database.
 
 - Multi-step application flow, events calendar, two membership tracks
-- Content and applications stored as JSON files on the server — a decision sized to the write volume, documented in the case study
-- Hand-rolled JWT authentication in an `httpOnly` cookie
-- Custom admin panel: events, news, image uploads, membership applications
+- Content stored as JSON files on the server, sized to the real write volume
+- JWT authentication in an httpOnly cookie, custom admin panel
 - Self-hosted on a VPS — Nginx, PM2
 
-### Other production sites
+### Uğur Klima Vent — corporate site with content admin
+[klimavent.az](https://klimavent.az) · [Code →](https://github.com/NurlanQadirov/ugurklimavent)
+
+Trilingual corporate site for an HVAC company, with an admin panel so the client manages their own content.
+
+- Next.js App Router, i18n routing, Prisma
+- Admin panel at `/admin`, environment-based configuration, deploy scripts
+
+### nurlanqadirov.az — portfolio & case-study site
+[Live →](https://www.nurlanqadirov.az) · [Code →](https://github.com/NurlanQadirov/portfolio)
+
+- Four languages on separate routes (`/az`, `/en`, `/ru`, `/tr`) with localised slugs and hreflang
+- Connected JSON-LD graph (Person, Service, FAQPage, BreadcrumbList…) addressed by `@id`
+- Open Graph images generated per case study at request time
+
+---
+
+## Other work
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Telco Group](https://www.nurlanqadirov.az/en/projects/telco-group) | IT infrastructure, cybersecurity and cloud company — live system-status panel, 25+ systems in four solution groups | Next.js, TypeScript, Tailwind |
-| [RentCar Baku](https://www.nurlanqadirov.az/en/projects/rentcar-baku) | Luxury car rental platform — trilingual routing, filtering by brand/class/budget, WhatsApp booking flow | Next.js, TypeScript, Tailwind |
-| [Cyber Mine](https://www.nurlanqadirov.az/en/projects/cyber-mine) | Cybersecurity and IT consulting firm | React, Vite, Tailwind |
-| [Aykhan Ashrafov](https://www.nurlanqadirov.az/en/projects/aykhan-ashrafov) | Cybersecurity engineer portfolio — terminal aesthetics, live log panel, verifiable certifications | React, Vite, Tailwind, Framer Motion |
-| [Reform / MyData](https://www.nurlanqadirov.az/en/projects/reform-mydata) | Digital transformation company — Cisco networking, cybersecurity, IT consulting | React, Vite, Tailwind |
-| [ZM Tech](https://www.nurlanqadirov.az/en/projects/zm-tech) | IT services company — four service tracks in a tabbed panel | React, Vite, Tailwind |
-| [E-Partners](https://www.nurlanqadirov.az/en/projects/e-partners) | 360° business consultancy landing page | HTML, CSS, JavaScript — no framework |
-| [Dəniz Restaurant](https://www.nurlanqadirov.az/en/projects/deniz-qr-menu) | Trilingual QR menu, 14 categories, built for weak restaurant Wi-Fi | React, Vite, Tailwind |
+| Telco Group | IT infrastructure & cybersecurity company — live system-status panel, 25+ systems in four solution groups | Next.js, TypeScript, Tailwind |
+| Cyber Mine | Cybersecurity & IT consulting firm | React, Vite, Tailwind |
+| Aykhan Ashrafov | Cybersecurity engineer portfolio — terminal aesthetic, live log panel, verifiable certifications | React, Vite, Tailwind, Framer Motion |
+| Reform / MyData | Digital transformation company — networking, cybersecurity, IT consulting | React, Vite, Tailwind |
+| ZM Tech | IT services company — four service tracks in a tabbed panel | React, Vite, Tailwind |
+| Dəniz Restaurant | Trilingual QR menu, 14 categories, built for weak restaurant Wi-Fi | React, Vite, Tailwind |
+| E-Partners | Business consultancy landing page | HTML, CSS, JavaScript |
+| RentCar Baku *(personal project)* | Car rental platform — trilingual routing, filtering by brand/class/budget, WhatsApp booking flow | Next.js, TypeScript, Tailwind |
 
 ---
 
 ## Stack
 
-**Frontend** — React · Next.js (App Router) · TypeScript · Tailwind CSS · Redux · Framer Motion · Vite
-
-**Backend** — Next.js route handlers · Node.js · Prisma · SQLite · REST API design · JWT authentication
-
-**Infrastructure** — VPS deployment · Nginx reverse proxy · PM2 · Vercel
-
-**Also** — technical SEO · structured data (JSON-LD) · Core Web Vitals · multilingual architecture (hreflang, per-locale routing) · web accessibility
+**Frontend** — React · Next.js (App Router, Server Components) · TypeScript · Tailwind CSS · Redux · Framer Motion · Vite
+**Backend** — Next.js route handlers · Node.js · Prisma · SQLite · REST APIs · JWT auth
+**Infrastructure** — VPS · Nginx · PM2 · Vercel · Git
+**Also** — technical SEO · structured data (JSON-LD) · Core Web Vitals · i18n architecture · accessibility
 
 ---
 
 ## How I work
 
-A few things that are defaults in my projects rather than extras:
-
-- **Authentication tokens go in `httpOnly` cookies, not `localStorage`** — an XSS hole anywhere on a site should not hand over an admin session. Auth checks live inside every route handler, not only in middleware; hiding an interface is not protection.
-- **Clients manage their own content.** If a price change or a new blog post requires a developer, the site is stale within three months. Every project that needs one gets a real admin panel.
-- **Technology sized to the load.** Harmal runs on SQLite and Aristocrat runs on JSON files — both deliberate, both explained in their case studies. The hard part of engineering is not adding technology, it's the discipline of not adding what isn't needed.
-- **Structured data on every page**, so search engines and AI assistants read facts rather than infer them.
+- **Security is a default, not a feature.** Auth tokens live in httpOnly cookies, not localStorage. Auth checks run inside every route handler, not only in middleware — hiding a button is not protection.
+- **Clients own their content.** If changing a price needs a developer, the site is stale within months. Projects that need one get a real admin panel.
+- **Technology sized to the load.** One project runs on SQLite, another on JSON files — both deliberate, both documented. The discipline is in not adding what isn't needed.
+- **Built to be read by machines too.** Structured data on every page, so search engines and AI assistants read facts instead of guessing.
 
 ---
 
-## Contact
-
-- 🌐 Portfolio & case studies — [nurlanqadirov.az](https://www.nurlanqadirov.az)
-- 💼 LinkedIn — [nurlan-qadirov](https://www.linkedin.com/in/nurlan-qadirov-617470315/)
-- 💬 WhatsApp — [+994 50 454 41 11](https://wa.me/994504544111)
-- ✉️ Email — info@nurlanqadirov.az
-
-Available for freelance and contract work, remotely or on-site in Baku.
+💬 Looking for a frontend developer in Istanbul? Reach me at **info@nurlanqadirov.az** or on [LinkedIn](https://www.linkedin.com/in/nurlan-qadirov-617470315).
